@@ -1,0 +1,11 @@
+diff --git a/todo.ts b/todo.ts
+index d03cfe0..1e19021 100644
+--- a/todo.ts
++++ b/todo.ts
+@@ -26,5 +26,6 @@ const arg = process.argv[3];
+ if (cmd === "add") addTodo(arg ?? "");
+ else if (cmd === "list") listTodos();
+ else if (cmd === "remove") { todos = todos.filter(t => t.id !== parseInt(arg ?? "0", 10)); console.log("Removed"); }
++  else if (cmd === "remove") { todos = todos.filter(t => t.id !== parseInt(arg ?? "0", 10)); console.log("Removed"); }
+   else if (cmd === "done") completeTodo(parseInt(arg ?? "0", 10));
+ else { console.log("Usage: todo <add|list|done> [arg]"); }
